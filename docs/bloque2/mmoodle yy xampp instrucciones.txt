@@ -1,0 +1,72 @@
+MOODLE PARA WINDOWS
+==================
+
+Este paquete contiene todo lo necesario para ejecutar Moodle en un equipo con Windows.
+
+Moodle viene empaquetado junto con Apache, MariaDB y PHP.
+
+
+
+
+CÓMO UTILIZARLO
+===============
+
+1. Ejecuta «Start Moodle.exe» para iniciar el sistema.
+
+2. ¡Accede a http://localhost/ para utilizar tu sitio Moodle!
+
+3. Otras personas pueden acceder a través de http://xxx.xxx.xxx.xxx, donde
+   xxx.xxx.xxx.xxx es la dirección IP o el nombre de tu equipo Windows.
+
+4. Si deseas detener el servidor Moodle, utiliza «Stop Moodle.exe».
+
+
+
+
+INFORMACIÓN TÉCNICA
+===================
+
+1. Start/Stop Moodle.exe
+
+«Start Moodle.exe» ejecuta el script de instalación de XAMPP
+ubicado en server/install/install.php. A continuación, inicia Apache y MariaDB.
+«Stop Moodle.exe» detiene los procesos de Apache y MariaDB.
+
+
+2. XAMPP (https://www.apachefriends.org/en/xampp.html)
+
+Si lo deseas, puedes utilizar directamente los archivos ejecutables de XAMPP.
+Se encuentran en el directorio «server».
+
+
+3. Moodle (https://moodle.org/)
+
+Todos los archivos de Moodle se encuentran en server/moodle/.
+
+
+4. Configuración de rendimiento (https://docs.moodle.org/en/Performance)
+
+Para optimizar tu entorno Moodle, consulta la documentación sobre el rendimiento de Moodle.
+
+
+
+
+SOLUCIÓN DE PROBLEMAS
+=====================
+
+Si «Start Moodle.exe» no funciona y la ventana se cierra automáticamente,
+es posible que haya algún elemento bloqueando el puerto 80 en tu equipo. Asegúrate de que no haya otros servidores web ejecutándose en este puerto, de que Skype esté configurado para no utilizar el puerto 80, de que los cortafuegos (firewalls) estén abiertos, etc.
+
+Otra posible causa es que el PHP incluido en este paquete requiera el paquete redistribuible de Microsoft Visual C++ 2019 (VS16) o una versión más reciente, disponible en:
+https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+
+Para obtener más información, visita:
+https://docs.moodle.org/en/Complete_install_packages_for_Windows
+
+No cambies el nombre de la carpeta «server/». De lo contrario, «Start Moodle.exe» y «Stop Moodle.exe» dejarán de funcionar y tendrás que utilizar los archivos ejecutables de XAMPP (xampp-control.exe).
+
+
+
+¡Gracias por utilizar Moodle!
+
+Moodle HQ (https://moodle.com)
